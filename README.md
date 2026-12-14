@@ -2,7 +2,7 @@
 
 1장에서는 Cargo 프로젝트의 파일 구성과 실행 흐름을 먼저 살펴봅니다. 2~12장에서는 변수와 함수부터 소유권, 오류 처리, 반복자까지 주제별로 Rust, C++20, Go의 코드와 실제 실행 결과를 비교합니다.
 
-[01장 · 프로젝트 구조부터 읽기](lessons/01.md) · [EPUB 다운로드](book/rust-basics.epub?raw=true) · [Cargo 예제 프로젝트](examples/number_parser/)
+**[GitHub Pages에서 읽기](https://minjae-cheon.github.io/rustsdk/)** · [01장 · 프로젝트 구조부터 읽기](lessons/01.md) · [EPUB 다운로드](book/rust-basics.epub?raw=true) · [Cargo 예제 프로젝트](examples/number_parser/)
 
 ## 목차
 

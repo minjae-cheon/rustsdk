@@ -28,3 +28,12 @@ cargo clippy --all-targets --frozen -- -D warnings
 ## HTML 및 EPUB
 
 저장소 루트에서 `python3 tools/book.py`를 실행하면 예제 검증 후 `dist/rust-basics.html`과 `dist/rust-basics.epub`을 생성합니다. 각 장의 마지막 구분선 아래에 있는 저장소 탐색 링크는 제외합니다. EPUB 갱신 시에는 생성된 파일을 `book/rust-basics.epub`에 복사합니다.
+
+## GitHub Pages
+
+[온라인 문서](https://minjae-cheon.github.io/rustsdk/)는 `lessons/01.md`부터 `lessons/12.md`까지를 사용합니다. 각 장의 첫 줄에서 목차를 만들고, 2~12장의 비교 영역에 해당 Rust 예제와 C++20 및 Go 예제를 탭으로 표시합니다. 비교에 쓰는 Rust 절 제목을 바꿀 때는 `tools/pages.py`의 `RUST_SECTIONS`도 갱신합니다.
+
+- 로컬 빌드에는 Python 3과 mdBook 0.5.4가 필요합니다. 저장소 루트에서 `python3 tools/pages.py`를 실행하면 `dist/pages/`에 정적 사이트가 만들어집니다.
+- `main`에 푸시하면 [Pages 워크플로](../.github/workflows/pages.yml)가 빌드한 사이트를 배포합니다. Actions에서 수동으로 다시 실행할 수도 있습니다.
+- 사이트 빌드는 예제를 실행하지 않습니다. 원고가 바뀌면 위 검증 절차를 사용합니다. 다운로드용 EPUB은 저장소의 `book/rust-basics.epub`을 그대로 배포합니다.
+- 검색은 브라우저에서 처리합니다. 마지막으로 읽은 장과 스크롤 위치, 선택한 비교 탭은 해당 브라우저의 로컬 저장소에 기록합니다. 사이트 첫 화면에서 ‘이어서 읽기’를 선택하면 복원됩니다.

@@ -1,0 +1,19 @@
+[book]
+title = "Rust 기초"
+description = "Cargo 프로젝트 구조부터 소유권과 오류 처리까지, Rust를 C++20 및 Go와 비교합니다."
+language = "ko"
+src = "src"
+
+[output.html]
+site-url = "/rustsdk/"
+git-repository-url = "https://github.com/minjae-cheon/rustsdk"
+preferred-dark-theme = "navy"
+additional-css = ["reader.css"]
+additional-js = ["reader.js"]
+
+[output.html.playground]
+runnable = false
+
+[output.html.search]
+heading-split-level = 3
+expand = true

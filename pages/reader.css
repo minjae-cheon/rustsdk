@@ -1,0 +1,52 @@
+:root {
+    --content-max-width: 760px;
+    --sidebar-target-width: 296px;
+    --page-padding: clamp(12px, 3vw, 32px);
+}
+.light {
+    --fg: #202c3d;
+    --links: #1859a5;
+    --sidebar-active: #124f97;
+    --sidebar-bg: #f6f8fb;
+    --sidebar-fg: #3e4e63;
+    --icons: #4b5d73;
+    --table-border-color: #dbe2eb;
+}
+body { font-family: system-ui, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+main { word-break: keep-all; overflow-wrap: anywhere; }
+.content :is(p, ol, ul) { line-height: 1.85; }
+main li + li { margin-top: .5em; }
+main h1 { font-size: clamp(2.4rem, 3.4vw, 3.2rem); margin: 1.2em 0 .7em; letter-spacing: -.035em; }
+main h2 { font-size: 2.1rem; margin: 2em 0 .7em; letter-spacing: -.025em; }
+main pre code { line-height: 1.6; padding: 1em; border-radius: 7px; white-space: pre-wrap; word-break: normal; overflow-wrap: anywhere; }
+.light main pre code { background: #f4f6fa; }
+main pre code.language-text { background: var(--sidebar-bg); border-left: 3px solid var(--links); }
+main p:has(> strong:only-child) { margin-bottom: -.6em; font-size: 1.4rem; color: var(--links); }
+main table { width: 100%; font-size: .94em; line-height: 1.6; }
+main table :is(th, td) { padding: .55em .7em; }
+.sidebar .chapter { margin-top: 1.5rem; }
+.sidebar .chapter::before { content: "Rust 기초"; display: block; padding: 0 1rem 1.8rem; font-weight: 700; font-size: 1.9rem; }
+.sidebar .chapter li.chapter-item { margin-top: .25em; }
+.chapter-link-wrapper > a { display: block; width: 100%; padding: .65em .7em; border-radius: 5px; }
+.chapter-link-wrapper strong { display: inline-block; min-width: 2.1em; font-variant-numeric: tabular-nums; font-weight: 500; opacity: .8; }
+.chapter-link-wrapper a.active, .chapter-link-wrapper a:hover { background: color-mix(in srgb, var(--sidebar-active) 9%, transparent); }
+.chapter-link-wrapper a.active { font-weight: 700; }
+.download-book { display: block; border-top: 1px solid var(--table-border-color); margin: 1.5rem 1rem 3rem; padding-top: 1.5rem; color: var(--links); text-decoration: none; }
+.resume { display: block; padding: .9em; margin: 1em 0; border-radius: .4em; background: var(--sidebar-bg); font-weight: 600; }
+[role=tablist] { display: flex; gap: .5rem; border-bottom: 1px solid var(--table-border-color); scroll-margin-top: 7rem; }
+[role=tab] { cursor: pointer; background: none; color: var(--fg); font: inherit; font-size: 1.5rem; padding: 1.2rem 1.6rem; border: 0; border-bottom: 3px solid transparent; }
+[role=tab][aria-selected=true] { border-color: currentColor; color: var(--links); font-weight: 700; }
+[role=tab]:hover { background: var(--sidebar-bg); }
+@media screen {
+    [role=tabpanel] h3 { display: none; }
+}
+@media (max-width: 600px) {
+    main pre code { font-size: 1.3rem; padding: .8em; }
+    main h2 { font-size: 1.9rem; }
+    main table { font-size: 1.35rem; }
+    main table :is(th, td) { padding: .5em .35em; }
+}
+@media print {
+    .resume, [role=tablist] { display: none; }
+    [role=tabpanel][hidden] { display: block; }
+}
