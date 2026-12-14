@@ -1,0 +1,18 @@
+body { line-height: 1.8; word-break: keep-all; overflow-wrap: anywhere; }
+h1, h2 { line-height: 1.42; margin-top: 1.6em; }
+h1 { font-size: 1.55em; }
+h2 { font-size: 1.22em; }
+pre, code { font-family: monospace; }
+pre {
+  font-size: .82em;
+  line-height: 1.55;
+  padding: .75em;
+  background: #f1f4f8;
+  color: #172438;
+  white-space: pre-wrap;
+  word-break: break-all;
+  overflow-wrap: break-word;
+}
+pre.text { background: #e5eef7; color: #123969; }
+td, th { padding: .4em; border-bottom: 1px solid #aaa; }
+table { width:100%; font-size:.88em; }
